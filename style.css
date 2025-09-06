@@ -1,0 +1,628 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    background-color: black;
+    color: white;
+    overflow: hidden;
+  }
+  .main {
+    display: flex;
+    height: 100vh;
+  }
+  /* Header */
+  .header {
+    background-color: black;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 64px;
+    display: flex;
+    
+  }
+  .header .logo {
+    height: 72px;
+    width: 72px;
+    margin-left: 30px;
+    margin-top: 17px;
+  }
+  
+  .home {
+    height: 50px;
+    width: 50px;
+    background-color: #212121;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 340px;
+    margin-top: 7px;
+  }
+  
+  .home i {
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+  }
+  .home i:hover{
+    font-size: 27px;
+  }
+  .search{
+    width: 475px;
+    height: 40px;
+    background-color: #212121;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    margin-left: 20px;
+    margin-top: 10px;
+  }
+ 
+  .search-input{
+    width: 400px;
+    background-color: #212121;
+    text-decoration: none;
+    color: white;
+    outline: none;
+    border: none;
+    font-size: 16px;
+    margin: 0px 15px;
+  }
+  .search i{
+    
+    font-size: 24px;
+    margin-left: 20px;
+    cursor: pointer;
+    
+  }
+  .search i:hover{
+    font-size: 26px;
+  }
+  .browse i{
+    position: relative;
+    right: 30px;
+    top: 1px;
+    cursor: pointer;
+  }
+  .browse i:hover{
+    font-size: 26px;
+  }
+  .badge1 i{
+    font-size: 16px;
+    color: #B3B3B3;
+  }
+  .badge1 a{
+    text-decoration: none;
+    color: #B3B3B3;
+    font-weight:600;
+    margin-left: 2px;
+    font-size: 14px;
+  }
+  .badge1{
+    width: 130px;
+    
+    margin-left: 15px;
+    margin-top: 20px;
+    transition: transform 0.2s;
+  }
+  .badge1:hover{
+    transform: scale(1.05);
+    color: aliceblue;
+  }
+  .badge2{
+    width: 144px;
+    height: 32px;
+    margin-left: 30px;
+    margin-top: 14px;
+  }
+  .badge2 .btn{
+    border-radius: 20px;
+    width: 140px;
+    height:35px;
+    font-size: 12px;
+    font-weight: bolder;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+    
+  }
+  .badge2 .btn:hover{
+    transform: scale(1.05);
+  }
+  .icon1{
+    font-size: 20px;
+    margin-top: 18px;
+    margin-left: 35px;
+    color: #B3B3B3;
+    cursor: pointer;
+    
+  }
+  .icon1:hover{
+    color: #ffffff;
+  }
+  .icon2{
+    font-size: 17px;
+    margin-top: 19px;
+    margin-left: 20px;
+    color: #B3B3B3;
+    cursor: pointer;
+    
+  }
+  .icon2:hover{
+    color: #ffffff;
+  }
+  .account{
+    height: 30px;
+    width: 30px;
+    background-color: #b6582f;
+    border-radius: 50%;
+    border: 10px solid #2C2421;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 20px;
+  font-weight: bolder;
+  margin-left: 20px;
+  margin-top: 6px;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+  }
+  .account:hover{
+    transform: scale(1.1);
+  }
+
+  .logo img {
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+  }
+  /* Sidebar */
+  .sidebar {
+    background-color: #121212;
+    width: 400px;
+    border-radius: 12px;
+    margin-top: 65px;
+    margin-bottom: 80px;
+  }
+  /* Library Options */
+  .options {
+    display: flex;
+    background-color: #121212;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 12px;
+  }
+  .lib-options {
+    background-color: #121212;
+    display: flex;
+    align-items: center;
+    color: white;
+    opacity: 1;
+    position: relative; 
+  }
+  .lib-options:hover {
+    opacity: 1;
+  }
+  .lib-options img {
+    height: 20px; 
+    width: 20px;
+    position: absolute; 
+    left: -30px;      
+    opacity: 0.7;       
+    transition: all 0.3s ease; 
+  }
+  .sidebar:hover .lib-options img {
+    left: 10px;  
+  }
+  .sidebar:hover .lib-options a {
+    padding-left: 40px; 
+  }
+  .lib-options img:hover{
+    opacity: 1;
+  }
+  .lib-options a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding-left: 15px; 
+    transition: padding-left 0.3s ease; 
+  }
+  /* Create Button */
+  .icons {
+    background-color: transparent;
+    margin-right: 20px;
+  }
+  .create-btn {
+    background-color: #242424;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  .create-btn:hover {
+    background-color: #626363;
+  }
+  /* Main Content */
+  .maincontent {
+    background-color: #121212;
+    flex: 1;
+    border-radius: 16px;
+    overflow: auto;
+    margin-left: 16px;
+    margin-top: 65px;
+    margin-bottom: 80px;
+  }
+  /* Music Player */
+  
+  .box{
+    width: 340px;
+    
+    padding: 16px 20px;
+    margin-top: 30px;
+    margin-left: 10px;
+    background-color: #242424;
+    border-radius: 12px;
+  }
+  .lib-boxes .box-p1{
+    width: 400px;
+    height: 22px;
+    line-height: 2px;
+    font-weight: 550;
+    padding-top:8px;
+  }
+  .lib-boxes .box-p2{
+    width: 300px;
+    height: 19px;
+    opacity: 0.9;
+    font-size: 14px;
+    padding-top:3px ;
+    padding-bottom: 15px;
+  }
+  .lib-boxes .badge{
+    border-radius: 20px;
+    padding: 4px 16px;
+    width: 160px;
+    height: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3 ease;
+  }.lib-boxes .badge:hover{
+    transform: scale(1.05);
+  }
+  .sticky-nav .badgeA{
+    border-radius: 20px;
+    padding: 4px 10px;
+    width: 50px;
+    height: 32px;
+    cursor: pointer;
+    color: black;
+    font-weight: 500;
+    margin-left: 30px;
+    margin-top: 30px;
+  }
+  .sticky-nav .badgeB{
+    border-radius: 20px;
+    padding: 4px 10px;
+    width: 70px;
+    height: 32px;
+    cursor: pointer;
+    color: rgb(254, 254, 254);
+    font-weight: 500;
+    margin-left: 10px;
+    background-color: #333333;
+    outline: none;
+    border: none;
+    
+  }
+  .sticky-nav .badgeC{
+    border-radius: 20px;
+    padding: 4px 10px;
+    width: 90px;
+    height: 32px;
+    cursor: pointer;
+    color: rgb(254, 254, 254);
+    font-weight: 500;
+    margin-left: 10px;
+    background-color: #333333;
+    outline: none;
+    border: none;
+    
+  }
+  .sticky-nav{
+    height: 80px;
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+  }
+  .sticky-nav .badgeA:hover{
+    background-color: #ccc9c7;
+  }
+  .sticky-nav .badgeB:hover{
+    background-color: #545353;
+  }
+  .sticky-nav .badgeC:hover{
+    background-color: #545353;
+  }
+  .card{
+    width: 180px;
+    height: 230px;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 10px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+  .card-img{
+    width: 100%;
+    border-radius: 10px;
+  }
+  .card-info{
+    font: 16px;
+    height: 22px;
+  }
+  .cards{
+    padding: 0 30px 0 30px;
+  }
+  .card-container{
+    padding-top: 23px;
+    display: flex;
+    gap: 1rem; 
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  .card-container::-webkit-scrollbar {
+    display: none;
+  }
+  h2{
+    padding-top: 40px;
+    cursor: pointer;
+    
+  }
+  h2:hover{
+    text-decoration: underline;
+  }
+  p{
+    padding-top: 10px;
+    font-size: 13px;
+    line-height: 20px; 
+    opacity: 0.8;
+  }
+  .card:hover{
+    background-color: #242424;
+  }
+  .cards-header {
+    display: flex; /* h2 aur link ko ek line mein laata hai */
+    justify-content: space-between; /* Dono ke beech maximum space daalta hai */
+    align-items: baseline; /* Dono ko aapsi text ke base par align karta hai */
+  }
+  .show-all-btn {
+    color: #b3b3b3; /* Spotify jaisa halka grey color */
+    text-decoration: none; /* Neeche ki line hatane ke liye */
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .show-all-btn:hover {
+    text-decoration: underline; /* Hover karne par line dikhegi */
+  }
+  .title{
+    font-size: 16px;
+    opacity: 1;
+  }
+  .card-Z{
+    width: 180px;
+    height: 290px;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 10px;
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+  .card-Z:hover{
+    background-color: #242424;
+  }
+  
+  .footer {
+   
+    color: #b3b3b3;
+    padding: 40px 30px;
+    font-size: 14px;
+    width: 900px;
+  }
+  
+  .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+  
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    min-width: 160px;
+  }
+  
+  .footer-section h4 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .footer-socials i {
+    font-size: 20px;
+    background-color: #222;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .footer-socials i:hover {
+    background-color: #333;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 12px;
+    color: #b3b3b3;
+    margin-bottom: 30px;
+  }
+  
+  .footer-links p {
+    cursor: pointer;
+  }
+  
+  .footer-links p:hover {
+    color: white;
+  }
+  
+  .copyright {
+    font-size: 12px;
+    color: #b3b3b3;
+  }
+  .line{
+    border-top: 2px solid white;
+    opacity: 0.3;
+    height: 30px;
+   width: 1000px;
+  }
+  .footer-section p:hover{
+    color: white;
+    text-decoration: underline;
+  }
+  .musicplayer {
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .album{
+    width: 25%;
+  }
+  .player{
+    width: 50%;
+  }
+  .controls{
+    width: 25%;
+  }
+  .player-control-icon{
+    height: 20px;
+    margin-right: 24px;
+    opacity: 0.7;
+  }
+  .player-control-icon:hover{
+    opacity: 1;
+    cursor: pointer;
+  }
+  .player-controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  }
+  .playback-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .progress-bar{
+    width: 70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+  }
+  .progress-bar::-webkit-slider-runnable-track{
+    background-color: white;
+    border-radius: 100px;
+    height: 4px;
+    margin-left: 9px;
+    margin-right: 9px;
+  }
+  .progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: green;
+    border-radius: 50%;
+    margin-top: -6px;
+  }
+  .album{
+    display: flex;
+  }
+  .album-img{
+    height: 50px;
+    border-radius: 10px;
+    margin-left: 25px;
+  }
+  .album h4{
+    font-size: 12px;
+    margin-left: 10px;
+    margin-top: 13px;
+  }
+  .album h4:hover{
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  .album i{
+    margin-left: 10px;
+    margin-top: 12px;
+    opacity: 0.7;
+  }
+  .album i:hover{
+    cursor: pointer;
+    opacity: 1;
+  }
+  .volume::-webkit-slider-runnable-track{
+    background-color: white;
+    border-radius: 70px;
+    height: 5px;
+    
+  }
+  .volume::-webkit-slider-thumb{
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: rgb(185, 137, 25);
+    border-radius: 50%;
+    margin-top: -5px;
+  }
+  .volume:hover{
+    cursor: pointer;
+  }
+  .controls i{
+    margin: 10px;
+    opacity: 0.7;
+  }
+  .controls i:hover{
+    opacity: 1;
+    cursor: pointer;
+    
+  }
+  .controls{
+    margin-left: 30px;
+    display: flex;
+    justify-content: center;
+  }

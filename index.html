@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify - Web Player: Music for Everyone</title>
+  <!-- Favicon -->
+  <link rel="icon" href="./asset/logo.png" />
+  <!-- Font and Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <img src="./asset/nav logo.png" alt="Spotify Logo" />
+      </div>
+      <div class="home">
+        <i class="fa-solid fa-house"></i>
+      </div>
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" class="search-input" placeholder="What do you want to play?" />
+        <div class="browse">
+          <i class="fa-solid fa-box-archive action-icon"></i>
+        </div>
+      </div>
+      <div class="badge2">
+        <button class="btn">Explore Premium</button>
+      </div>
+      <div class="badge1">
+        <i class="fa-solid fa-download"></i>
+        <a href="#">Install App</a>
+      </div>
+      <div class="icon1">
+        <i class="fa-regular fa-bell"></i>
+      </div>
+      <div class="icon2">
+        <i class="fa-solid fa-user-group"></i>
+      </div>
+      <div class="account">D</div>
+    </div>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="library">
+        <div class="options">
+          <div class="lib-options">
+            <img src="./asset/library_icon.png" alt="Library Icon" />
+            <a href="#">Your Library</a>
+          </div>
+          <div class="icons">
+            <button class="create-btn">+ Create</button>
+          </div>
+        </div>
+        <!-- Well done adding onboarding UI boxes! -->
+        <div class="lib-boxes">
+          <div class="box">
+            <div class="box-p1">Create your first playlist</div>
+            <div class="box-p2">It's easy, we'll help you</div>
+            <button class="badge">Create Playlist</button>
+          </div>
+          <div class="box">
+            <div class="box-p1">Let's find some podcasts to follow</div>
+            <div class="box-p2">We'll keep you updated on new episodes</div>
+            <button class="badge">Browse Podcasts</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Main Content -->
+    <div class="maincontent">
+      <div class="sticky-nav">
+        <button class="badgeA">All</button>
+        <button class="badgeB">Music</button>
+        <button class="badgeC">Podcasts</button>
+      </div>
+      <!-- Recommended Section -->
+      <div class="cards">
+        <div class="cards-header">
+          <h2>Recommended for you</h2>
+          <a href="#" class="show-all-btn">Show all</a>
+        </div>
+        <div class="card-container">
+          <div class="card">
+            <img src="./asset/card-1.jpeg" alt="Telugu Music" class="card-img" />
+            <p class="card-info">The finest set of Telugu music from the past...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-2.jpeg" alt="Hindi Music" class="card-img" />
+            <p class="card-info">Hottest Hindi music that India is listening to...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-3.jpeg" alt="Tamil Music" class="card-img" />
+            <p class="card-info">Finest collection of Tamil music from the past 10...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-4.jpeg" alt="Bollywood Central" class="card-img" />
+            <p class="card-info">Bollywood central, jab baje toh seedha dil ke...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-5.jpeg" alt="Punjabi Hits" class="card-img" />
+            <p class="card-info">Ultimate 101 Punjabi hits with Diljit Dosanjh...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-6.jpeg" alt="Indian Rap" class="card-img" />
+            <p class="card-info">India's rap scene. Cover DIVINE</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-7.jpeg" alt="I-Pop Icons" class="card-img" />
+            <p class="card-info">Hottest track from your favourite I-pop icons...</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-8.jpeg" alt="Indian Indie" class="card-img" />
+            <p class="card-info">Most exciting artists from the Indian indie...</p>
+          </div>
+        </div>
+      </div>
+      <!-- Recently Played -->
+      <div class="cards">
+        <div class="cards-header">
+          <h2>Recently Played</h2>
+          <a href="#" class="show-all-btn">Show all</a>
+        </div>
+        <div class="card-container">
+          <div class="card">
+            <img src="./asset/card-3.jpeg" alt="Kollywood Cream" class="card-img" />
+            <p class="card-info">Kollywood Cream</p>
+          </div>
+          <div class="card">
+            <img src="./asset/card-9.jpeg" alt="Haryanvi Vibes" class="card-img" />
+            <p class="card-info">Yo Yo Haryanvi</p>
+          </div>
+        </div>
+      </div>
+      <!-- Editor's Pick -->
+      <div class="cards">
+        <div class="cards-header">
+          <h2>Editor's Pick</h2>
+          <a href="#" class="show-all-btn">Show all</a>
+        </div>
+        <div class="card-container">
+          <div class="card"><img src="./asset/card-11.jpeg" alt="Editor's Telugu" class="card-img" /><p class="card-info">The finest set of Telugu music from the past...</p></div>
+          <div class="card"><img src="./asset/card-12.jpeg" alt="Editor's Hindi" class="card-img" /><p class="card-info">Hottest Hindi music that India is listening to...</p></div>
+          <div class="card"><img src="./asset/card-13.jpeg" alt="Editor's Tamil" class="card-img" /><p class="card-info">Finest collection of Tamil music from the past 10...</p></div>
+          <div class="card"><img src="./asset/card-14.jpeg" alt="Bollywood Hits" class="card-img" /><p class="card-info">Bollywood central, jab baje toh seedha dil ke...</p></div>
+          <div class="card"><img src="./asset/card-15.jpeg" alt="Punjabi Collection" class="card-img" /><p class="card-info">Ultimate 101 Punjabi hits with Diljit Dosanjh...</p></div>
+          <div class="card"><img src="./asset/card-16.jpeg" alt="Indian Rap Divine" class="card-img" /><p class="card-info">India's rap scene. Cover DIVINE</p></div>
+          <div class="card"><img src="./asset/card-17.jpeg" alt="K-pop & I-pop" class="card-img" /><p class="card-info">Hottest track from your favourite I-pop icons...</p></div>
+        </div>
+      </div>
+      <!-- Starter Picks -->
+      <div class="cards">
+        <div class="cards-header">
+          <h2>To get you started</h2>
+          <a href="#" class="show-all-btn">Show all</a>
+        </div>
+        <div class="card-container">
+          <div class="card">
+            <img src="./asset/card-10.jpeg" alt="Haryanvi Starter" class="card-img" />
+            <p class="card-info">Gagan Haryanvi, Sandeep Susi...</p>
+          </div>
+        </div>
+      </div>
+      <!-- Podcast Episodes -->
+      <div class="cards">
+        <div class="cards-header">
+          <h2>Best Episodes of the Week</h2>
+          <a href="#" class="show-all-btn">Show all</a>
+        </div>
+        <div class="card-container">
+          <div class="card-Z">
+            <img src="./asset/card-18.jpeg" alt="Podcast Episode 1" class="card-img" />
+            <p class="title">159. India's <br />forgotten...</p>
+            <p class="card-info">3 Aug - 35 min</p>
+          </div>
+          <div class="card-Z">
+            <img src="./asset/card-19.jpeg" alt="Podcast Episode 2" class="card-img" />
+            <p class="title">Vishwanathan Anand on Magnus...</p>
+            <p class="card-info">2 Aug - 106 min</p>
+          </div>
+          <div class="card-Z">
+            <img src="./asset/card-20.jpeg" alt="Podcast Episode 3" class="card-img" />
+            <p class="title">The Ranveer Show (Hindi)...</p>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div class="footer">
+        <div class="line"></div>
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Company</h4>
+            <p>About</p>
+            <p>Jobs</p>
+            <p>For the Record</p>
+          </div>
+          <div class="footer-section">
+            <h4>Communities</h4>
+            <p>For Artists</p>
+            <p>Developers</p>
+            <p>Advertising</p>
+            <p>Investors</p>
+            <p>Vendors</p>
+          </div>
+          <div class="footer-section">
+            <h4>Useful links</h4>
+            <p>Support</p>
+            <p>Free Mobile App</p>
+            <p>Popular by Country</p>
+          </div>
+          <div class="footer-section">
+            <h4>Spotify Plans</h4>
+            <p>Premium Individual</p>
+            <p>Premium Duo</p>
+            <p>Premium Family</p>
+            <p>Premium Student</p>
+            <p>Spotify Free</p>
+          </div>
+          <div class="footer-socials">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+          </div>
+        </div>
+        <div class="footer-links">
+          <p>Legal</p>
+          <p>Safety & Privacy Center</p>
+          <p>Privacy Policy</p>
+          <p>Cookies</p>
+          <p>About Ads</p>
+          <p>Accessibility</p>
+        </div>
+        <div class="copyright">
+          © 2025 Spotify AB
+        </div>
+      </div>
+    </div>
+    <!-- Music Player -->
+    <div class="musicplayer">
+      <div class="album">
+        <img src="./asset/card-9.jpeg" alt="Current Playing Album" class="album-img" />
+        <h4>Yo Hai Haryanvi</h4>
+        <i class="fa-solid fa-circle-plus"></i>
+      </div>
+      <div class="player">
+        <div class="player-controls">
+          <img src="./asset/player_icon1.png" class="player-control-icon" alt="Shuffle" />
+          <img src="./asset/player_icon2.png" class="player-control-icon" alt="Previous" />
+          <img src="./asset/player_icon3.png" class="player-control-icon" style="opacity: 1; height: 29px;" alt="Play" />
+          <img src="./asset/player_icon4.png" class="player-control-icon" alt="Next" />
+          <img src="./asset/player_icon5.png" class="player-control-icon" alt="Repeat" />
+        </div>
+        <div class="playback-bar">
+          <span class="curren-time">00:00</span>
+          <input type="range" min="0" max="100" class="progress-bar" step="1" />
+          <span class="total-time">3:33</span>
+        </div>
+      </div>
+      <div class="controls">
+        <i class="fa-solid fa-share"></i>
+        <i class="fa-solid fa-bookmark"></i>
+        <i class="fa-solid fa-volume-high"></i>
+        <input type="range" min="0" max="100" value="0" class="volume" step="1" />
+        <i class="fa-solid fa-tv"></i>
+        <i class="fa-solid fa-expand"></i>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
